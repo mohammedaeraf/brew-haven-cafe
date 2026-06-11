@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Brew Haven – A stylish café offering premium coffee, artisan tea, fresh desserts, and light meals in a cozy, welcoming atmosphere." />
+  <meta name="keywords" content="café, coffee, tea, desserts, Brew Haven, premium coffee, artisan café" />
+  <meta name="author" content="Brew Haven" />
+  <title>Brew Haven – Every Cup Tells a Story</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Google Fonts: Cormorant Garamond (display) + DM Sans (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===================== STICKY NAVIGATION ===================== -->
+  <header class="navbar" id="navbar" role="banner">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo" aria-label="Brew Haven Home">
+        <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+        <span class="logo-text">Brew Haven</span>
+      </a>
+
+      <!-- Navigation Links -->
+      <nav class="nav-links" id="navLinks" role="navigation" aria-label="Main Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#menu" class="nav-link">Menu</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Mobile Hamburger -->
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section class="hero" id="home" aria-label="Hero">
+      <div class="hero-overlay"></div>
+      <img
+        src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1600&auto=format&fit=crop&q=80"
+        alt="Warm café interior with coffee cups and ambient lighting"
+        class="hero-bg"
+        loading="eager"
+      />
+      <div class="hero-content">
+        <p class="hero-eyebrow">Welcome to Brew Haven</p>
+        <h1 class="hero-title">Every Cup<br /><em>Tells a Story</em></h1>
+        <p class="hero-sub">Premium single-origin coffees, hand-crafted teas, and a space designed to slow you down — right in the heart of the city.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary">Explore Menu</a>
+          <a href="#contact" class="btn btn-ghost">Visit Us</a>
+        </div>
+      </div>
+      <!-- Scroll indicator -->
+      <div class="hero-scroll" aria-hidden="true">
+        <span></span>
+      </div>
+    </section>
+
+    <!-- ===================== ABOUT SECTION ===================== -->
+    <section class="about section" id="about" aria-labelledby="about-heading">
+      <div class="container about-grid">
+
+        <!-- Image Side -->
+        <div class="about-image-wrap">
+          <img
+            src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=800&auto=format&fit=crop&q=80"
+            alt="Barista carefully pouring latte art"
+            class="about-img"
+            loading="lazy"
+          />
+          <div class="about-badge">
+            <span class="badge-number">2012</span>
+            <span class="badge-label">Est. by Elena & Marco</span>
+          </div>
+        </div>
+
+        <!-- Text Side -->
+        <div class="about-text">
+          <p class="section-eyebrow">Our Story</p>
+          <h2 class="section-title" id="about-heading">Born from a Love of<br /><em>the Perfect Cup</em></h2>
+          <p class="about-body">Brew Haven began when Elena and Marco — a food scientist and a travelling barista — returned from sourcing trips across Ethiopia, Colombia, and Kyoto with one shared dream: a café where every ingredient is chosen with purpose and every visit feels like a pause worth taking.</p>
+          <p class="about-body">More than a decade later, Brew Haven remains family-owned, bean-to-cup obsessive, and committed to the neighbourhoods it calls home. We source directly from independent farms, bake in-house each morning, and keep our menu seasonal so that what you taste here cannot be tasted anywhere else.</p>
+
+          <ul class="about-values" role="list">
+            <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Direct-trade beans, ethically sourced</li>
+            <li><i class="fa-solid fa-heart" aria-hidden="true"></i> Made fresh daily, never frozen</li>
+            <li><i class="fa-solid fa-seedling" aria-hidden="true"></i> Packaging that's fully compostable</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===================== SPECIALTIES SECTION ===================== -->
+    <section class="specialties section" id="specialties" aria-labelledby="spec-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">What We Do Best</p>
+          <h2 class="section-title" id="spec-heading">Our Specialties</h2>
+          <p class="section-intro">Six craft categories, endless combinations — each one handled with the same care as your very first cup here.</p>
+        </div>
+
+        <div class="spec-grid" role="list">
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Signature Coffee</h3>
+            <p class="spec-desc">Single-origin espresso, cold-brew nitro, and seasonal lattes crafted by our SCA-certified baristas.</p>
+          </article>
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-leaf" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Artisan Tea</h3>
+            <p class="spec-desc">Loose-leaf estates from Darjeeling, Uji, and Yunnan — served in traditional teapots, brewed to the degree.</p>
+          </article>
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-cake-candles" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Fresh Desserts</h3>
+            <p class="spec-desc">Daily-baked croissants, tarts, and cakes — our pastry chef changes the display with the season.</p>
+          </article>
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-carrot" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Healthy Snacks</h3>
+            <p class="spec-desc">Granola bowls, overnight oats, seed crackers and nut butter — fuel that doesn't compromise on flavour.</p>
+          </article>
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-blender" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Fresh Juices</h3>
+            <p class="spec-desc">Cold-pressed daily from local produce. No concentrates, no added sugar — just fruit and a good pressing.</p>
+          </article>
+
+          <article class="spec-card" role="listitem">
+            <div class="spec-icon"><i class="fa-solid fa-utensils" aria-hidden="true"></i></div>
+            <h3 class="spec-name">Sandwiches & Wraps</h3>
+            <p class="spec-desc">House-baked sourdough, organic fillings, and sauces made from scratch — a proper lunch, done simply.</p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== FEATURED MENU ===================== -->
+    <section class="menu section" id="menu" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Featured Picks</p>
+          <h2 class="section-title" id="menu-heading">From Our Menu</h2>
+          <p class="section-intro">A short selection of what our guests love most. The full menu is available in-café — it changes with the harvest.</p>
+        </div>
+
+        <!-- Filter Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+          <button class="tab-btn" data-filter="coffee" role="tab" aria-selected="false">Coffee</button>
+          <button class="tab-btn" data-filter="food" role="tab" aria-selected="false">Food</button>
+          <button class="tab-btn" data-filter="drinks" role="tab" aria-selected="false">Drinks</button>
+        </div>
+
+        <div class="menu-grid" id="menuGrid">
+
+          <!-- Card 1 -->
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&auto=format&fit=crop&q=80" alt="Signature Ethiopian Espresso in a ceramic cup" loading="lazy" />
+              <span class="menu-tag">Bestseller</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Ethiopian Single-Origin</h3>
+                <span class="menu-price">₹280</span>
+              </div>
+              <p class="menu-desc">Washed Yirgacheffe with notes of bergamot, stone fruit, and a clean tea-like finish. Espresso or pour-over.</p>
+            </div>
+          </article>
+
+          <!-- Card 2 -->
+          <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&auto=format&fit=crop&q=80" alt="Lavender honey latte with latte art" loading="lazy" />
+              <span class="menu-tag">Seasonal</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Lavender Honey Latte</h3>
+                <span class="menu-price">₹320</span>
+              </div>
+              <p class="menu-desc">Espresso pulled over house-made lavender syrup and raw acacia honey, topped with steamed whole milk.</p>
+            </div>
+          </article>
+
+          <!-- Card 3 -->
+          <article class="menu-card" data-category="food">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&auto=format&fit=crop&q=80" alt="Avocado sourdough toast with poached eggs" loading="lazy" />
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Avocado Sourdough Toast</h3>
+                <span class="menu-price">₹390</span>
+              </div>
+              <p class="menu-desc">House-baked sourdough, smashed avocado, chilli flakes, micro greens, and two poached eggs.</p>
+            </div>
+          </article>
+
+          <!-- Card 4 -->
+          <article class="menu-card" data-category="food">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&auto=format&fit=crop&q=80" alt="Almond croissant on a white plate" loading="lazy" />
+              <span class="menu-tag">Baked Today</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Twice-Baked Almond Croissant</h3>
+                <span class="menu-price">₹220</span>
+              </div>
+              <p class="menu-desc">Laminated butter pastry, filled with frangipane, toasted almonds, and a light dusting of icing sugar.</p>
+            </div>
+          </article>
+
+          <!-- Card 5 -->
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&auto=format&fit=crop&q=80" alt="Glass of cold-pressed green juice" loading="lazy" />
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Green Revival Juice</h3>
+                <span class="menu-price">₹260</span>
+              </div>
+              <p class="menu-desc">Cold-pressed spinach, cucumber, green apple, ginger, and a squeeze of lime — pressed to order, never bottled.</p>
+            </div>
+          </article>
+
+          <!-- Card 6 -->
+          <article class="menu-card" data-category="drinks">
+            <div class="menu-img-wrap">
+              <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&auto=format&fit=crop&q=80" alt="Japanese matcha latte with foam art" loading="lazy" />
+              <span class="menu-tag">New</span>
+            </div>
+            <div class="menu-body">
+              <div class="menu-meta">
+                <h3 class="menu-name">Ceremonial Matcha Latte</h3>
+                <span class="menu-price">₹300</span>
+              </div>
+              <p class="menu-desc">Grade-A Uji matcha whisked in the traditional style, with oat milk and a touch of Hokkaido honey.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== WHY CHOOSE US ===================== -->
+    <section class="why section" id="why" aria-labelledby="why-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">The Brew Haven Difference</p>
+          <h2 class="section-title" id="why-heading">Why Guests Keep Coming Back</h2>
+        </div>
+
+        <div class="why-grid">
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-star" aria-hidden="true"></i></div>
+            <h3>Premium Ingredients</h3>
+            <p>We source from farms we've visited personally. Every bean, leaf, and flour has a provenance we can trace and a story we can tell.</p>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-certificate" aria-hidden="true"></i></div>
+            <h3>Skilled Baristas</h3>
+            <p>Our team trains under SCA-certified coaches. Dialling in an espresso is a craft here, not a routine.</p>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-couch" aria-hidden="true"></i></div>
+            <h3>Cozy Atmosphere</h3>
+            <p>Warm oak, soft lighting, and a playlist that earns its place — spaces for solo work, quiet catch-ups, and long lunches alike.</p>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-wifi" aria-hidden="true"></i></div>
+            <h3>Free High-Speed Wi-Fi</h3>
+            <p>Reliable 200 Mbps fibre. Stay for an hour or an afternoon — power sockets at every table, no purchase minimum after noon.</p>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-bolt" aria-hidden="true"></i></div>
+            <h3>Fast, Calm Service</h3>
+            <p>Your order in under four minutes. No shouted names — our team walks it to you with care, not urgency.</p>
+          </div>
+
+          <div class="why-item">
+            <div class="why-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+            <h3>Hygienic Environment</h3>
+            <p>Kitchen-standard cleanliness in every corner. We publish our daily cleaning logs — visible at the counter, always.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TESTIMONIALS ===================== -->
+    <section class="testimonials section" id="testimonials" aria-labelledby="test-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Guest Reviews</p>
+          <h2 class="section-title" id="test-heading">Heard in the Café</h2>
+        </div>
+
+        <div class="test-grid">
+
+          <article class="test-card">
+            <div class="test-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="test-quote">"I've worked from Brew Haven three days a week for two years. The Ethiopian pour-over is the most reliable thing in my life — and the almond croissant is a close second."</blockquote>
+            <div class="test-author">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Portrait of Priya Nair" class="test-avatar" loading="lazy" />
+              <div>
+                <p class="test-name">Priya Nair</p>
+                <p class="test-role">UX Designer, Bangalore</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-card test-card--featured">
+            <div class="test-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="test-quote">"As someone who's spent years in specialty coffee, I don't hand out compliments lightly. Brew Haven sources with genuine integrity, and it shows in every cup. It's rare."</blockquote>
+            <div class="test-author">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Portrait of Arjun Mehta" class="test-avatar" loading="lazy" />
+              <div>
+                <p class="test-name">Arjun Mehta</p>
+                <p class="test-role">Coffee Critic & Writer</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="test-card">
+            <div class="test-stars" aria-label="5 out of 5 stars">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+            <blockquote class="test-quote">"We brought our whole team here for a working lunch. The sandwiches were fresh, the service was quiet and attentive, and we didn't want to leave. High praise for a Monday afternoon."</blockquote>
+            <div class="test-author">
+              <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Portrait of Farah Siddiqui" class="test-avatar" loading="lazy" />
+              <div>
+                <p class="test-name">Farah Siddiqui</p>
+                <p class="test-role">Founder, Studio Kaash</p>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== GALLERY SECTION ===================== -->
+    <section class="gallery section" id="gallery" aria-labelledby="gallery-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Inside Brew Haven</p>
+          <h2 class="section-title" id="gallery-heading">A Glimpse of the Space</h2>
+        </div>
+
+        <div class="gallery-grid" role="list">
+          <figure class="gallery-item gallery-item--wide" role="listitem">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&auto=format&fit=crop&q=80" alt="Brew Haven café interior: warm wood tones and hanging pendant lights" loading="lazy" />
+            <figcaption>Our main floor — 40 seats, natural light all day</figcaption>
+          </figure>
+
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&auto=format&fit=crop&q=80" alt="Barista pouring espresso at the brew bar" loading="lazy" />
+            <figcaption>The brew bar</figcaption>
+          </figure>
+
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1559305616-3f99cd43e353?w=600&auto=format&fit=crop&q=80" alt="Close-up of latte art being poured" loading="lazy" />
+            <figcaption>Latte art in progress</figcaption>
+          </figure>
+
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=600&auto=format&fit=crop&q=80" alt="Freshly baked pastries arranged on a marble counter" loading="lazy" />
+            <figcaption>Morning pastry display</figcaption>
+          </figure>
+
+          <figure class="gallery-item" role="listitem">
+            <img src="https://images.unsplash.com/photo-1525610553991-2bede1a236e2?w=600&auto=format&fit=crop&q=80" alt="Guests seated at a sunlit café window table" loading="lazy" />
+            <figcaption>Window seating — best spot in the house</figcaption>
+          </figure>
+
+          <figure class="gallery-item gallery-item--tall" role="listitem">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?w=600&auto=format&fit=crop&q=80" alt="Overhead flat lay of coffee, notebook and croissant" loading="lazy" />
+            <figcaption>The classic Brew Haven setup</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section class="contact section" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-eyebrow">Find Us</p>
+          <h2 class="section-title" id="contact-heading">Come Say Hello</h2>
+        </div>
+
+        <div class="contact-grid">
+
+          <!-- Contact Info -->
+          <div class="contact-info">
+
+            <div class="info-block">
+              <div class="info-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></div>
+              <div>
+                <h3>Address</h3>
+                <p>14, Barista Lane, Indiranagar<br />Bangalore – 560 038, Karnataka</p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></div>
+              <div>
+                <h3>Phone</h3>
+                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></div>
+              <div>
+                <h3>Email</h3>
+                <p><a href="mailto:hello@brewhaven.in">hello@brewhaven.in</a></p>
+              </div>
+            </div>
+
+            <div class="info-block">
+              <div class="info-icon"><i class="fa-solid fa-clock" aria-hidden="true"></i></div>
+              <div>
+                <h3>Opening Hours</h3>
+                <p>Monday – Friday: 7:00 AM – 9:00 PM<br />
+                   Saturday – Sunday: 8:00 AM – 10:00 PM<br />
+                   <em>Public Holidays: 9:00 AM – 8:00 PM</em></p>
+              </div>
+            </div>
+
+            <!-- Google Maps Placeholder -->
+            <div class="map-placeholder" aria-label="Map showing Brew Haven location in Indiranagar, Bangalore">
+              <iframe
+                title="Brew Haven location on Google Maps"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d62208.67978963085!2d77.6087256!3d12.9715987!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae1670c9b44e6d%3A0xf8dfc3e8517e4fe0!2sBengaluru%2C%20Karnataka!5e0!3m2!1sen!2sin!4v1700000000000"
+                loading="lazy"
+                allowfullscreen=""
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-wrap">
+            <h3 class="form-title">Send Us a Message</h3>
+            <form class="contact-form" novalidate aria-label="Contact form">
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="fname">First Name</label>
+                  <input type="text" id="fname" name="fname" placeholder="Elena" autocomplete="given-name" required />
+                </div>
+                <div class="form-group">
+                  <label for="lname">Last Name</label>
+                  <input type="text" id="lname" name="lname" placeholder="Rossi" autocomplete="family-name" required />
+                </div>
+              </div>
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" placeholder="Table booking, feedback, partnership…" />
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help…" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo footer-logo" aria-label="Brew Haven">
+          <span class="logo-icon"><i class="fa-solid fa-mug-hot"></i></span>
+          <span class="logo-text">Brew Haven</span>
+        </a>
+        <p class="footer-tagline">A café built on good beans, honest craft, and the belief that slowing down is never a waste of time.</p>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" class="social-link" aria-label="Follow us on Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-link" aria-label="Follow us on Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-link" aria-label="Follow us on Twitter / X"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" class="social-link" aria-label="Watch us on YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <nav class="footer-links" aria-label="Footer navigation">
+        <h4 class="footer-heading">Quick Links</h4>
+        <ul role="list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Menu Links -->
+      <nav class="footer-links" aria-label="Menu categories footer">
+        <h4 class="footer-heading">On the Menu</h4>
+        <ul role="list">
+          <li><a href="#menu">Signature Coffee</a></li>
+          <li><a href="#menu">Artisan Tea</a></li>
+          <li><a href="#menu">Fresh Juices</a></li>
+          <li><a href="#menu">Desserts</a></li>
+          <li><a href="#menu">Sandwiches & Wraps</a></li>
+          <li><a href="#menu">Healthy Snacks</a></li>
+        </ul>
+      </nav>
+
+      <!-- Newsletter -->
+      <div class="footer-newsletter">
+        <h4 class="footer-heading">Stay in the Know</h4>
+        <p>Seasonal menus, new roasts, and the occasional quiet morning event — direct to your inbox. No noise.</p>
+        <form class="newsletter-form" novalidate aria-label="Newsletter subscription">
+          <label for="newsletter-email" class="sr-only">Your email address</label>
+          <input type="email" id="newsletter-email" name="nl-email" placeholder="your@email.com" autocomplete="email" required />
+          <button type="submit" aria-label="Subscribe to newsletter"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <p>&copy; 2025 Brew Haven. All rights reserved.</p>
+      <div class="footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <a href="#home" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </a>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+
+</body>
+</html>
